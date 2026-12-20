@@ -1,0 +1,637 @@
+/* === BASIC RESET & DARK THEME === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Circular', 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+body {
+  background-color: #000000;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+.spotify-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  padding: 8px;
+  gap: 8px;
+}
+
+/* === 3-COLUMN MAIN LAYOUT === */
+.main-body {
+  display: flex;
+  flex: 1;
+  gap: 8px;
+  overflow: hidden;
+}
+
+/* === COLUMN 1: LEFT SIDEBAR === */
+.left-sidebar {
+  width: 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.sidebar-box {
+  background-color: #121212;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.spotify-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 20px;
+  font-weight: 700;
+  margin-bottom: 18px;
+}
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 4px;
+  color: #b3b3b3;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: #ffffff;
+}
+
+.library-box {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  overflow-y: auto;
+}
+
+.library-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #b3b3b3;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.playlist-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.playlist-item:hover {
+  background-color: #1a1a1a;
+}
+
+.active-playlist {
+  background-color: #232323;
+}
+
+.liked-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 4px;
+  background: linear-gradient(135deg, #450af5, #c4efd9);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.all-songs-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 4px;
+  background-color: #282828;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.playlist-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.playlist-sub {
+  font-size: 12px;
+  color: #b3b3b3;
+}
+
+/* === COLUMN 2: CENTER VIEW === */
+.center-view {
+  flex: 1;
+  background: linear-gradient(180deg, #1f3b2c 0%, #121212 35%);
+  border-radius: 8px;
+  padding: 16px 24px;
+  overflow-y: auto;
+}
+
+.center-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.nav-arrows {
+  display: flex;
+  gap: 8px;
+}
+
+.circle-btn {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  background-color: rgba(0, 0, 0, 0.7);
+  border: none;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #242424;
+  padding: 10px 16px;
+  border-radius: 500px;
+  width: 320px;
+}
+
+.search-bar:focus-within {
+  border: 1px solid #ffffff;
+}
+
+.search-bar input {
+  background: none;
+  border: none;
+  color: #ffffff;
+  width: 100%;
+  outline: none;
+  font-size: 14px;
+}
+
+.section-header h1 {
+  font-size: 28px;
+  margin-bottom: 18px;
+}
+
+/* Quick Play Grid */
+.quick-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 28px;
+}
+
+.quick-card {
+  display: flex;
+  align-items: center;
+  background-color: rgba(255, 255, 255, 0.08);
+  border-radius: 4px;
+  overflow: hidden;
+  cursor: pointer;
+  position: relative;
+  transition: 0.2s;
+}
+
+.quick-card:hover {
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+.quick-card img {
+  width: 56px;
+  height: 56px;
+  object-fit: cover;
+}
+
+.quick-card span {
+  padding: 0 12px;
+  font-weight: 700;
+  font-size: 14px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.mini-play-btn {
+  position: absolute;
+  right: 10px;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: #1ed760;
+  border: none;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: 0.2s;
+  cursor: pointer;
+}
+
+.quick-card:hover .mini-play-btn {
+  opacity: 1;
+}
+
+/* Tracklist Table */
+.tracklist-section h2 {
+  font-size: 20px;
+  margin-bottom: 14px;
+}
+
+.empty-msg {
+  color: #b3b3b3;
+  font-size: 14px;
+  margin-top: 12px;
+}
+
+.tracks-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+}
+
+.tracks-table th {
+  color: #b3b3b3;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 8px 12px;
+  border-bottom: 1px solid #282828;
+}
+
+.track-row {
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.track-row:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.track-row td {
+  padding: 10px 12px;
+  font-size: 14px;
+}
+
+.active-row .track-title, .active-row .track-num {
+  color: #1ed760;
+}
+
+.track-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.track-info img {
+  width: 40px;
+  height: 40px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.track-title {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.track-artist, .track-album, .track-duration, .track-num {
+  color: #b3b3b3;
+  font-size: 13px;
+}
+
+.heart-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+/* === COLUMN 3: RIGHT SIDEBAR (NOW PLAYING) === */
+.right-sidebar {
+  width: 280px;
+  background-color: #121212;
+  border-radius: 8px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  overflow-y: auto;
+}
+
+.right-header {
+  font-weight: 700;
+  font-size: 15px;
+}
+
+.now-playing-card img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  object-fit: cover;
+  margin-bottom: 12px;
+}
+
+.now-playing-details {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.now-playing-details h3 {
+  font-size: 18px;
+}
+
+.now-playing-details p {
+  font-size: 13px;
+  color: #b3b3b3;
+}
+
+.queue-box {
+  background-color: #1a1a1a;
+  padding: 12px;
+  border-radius: 8px;
+}
+
+.queue-box h4 {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.queue-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.queue-item:hover {
+  background-color: #282828;
+}
+
+.queue-item img {
+  width: 38px;
+  height: 38px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.q-title {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.q-artist {
+  font-size: 11px;
+  color: #b3b3b3;
+}
+
+/* === BOTTOM PLAYER BAR === */
+.bottom-player {
+  height: 80px;
+  background-color: #000000;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 12px;
+}
+
+.player-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 28%;
+}
+
+.player-left img {
+  width: 54px;
+  height: 54px;
+  border-radius: 4px;
+  object-fit: cover;
+}
+
+.player-left h4 {
+  font-size: 14px;
+}
+
+.player-left p {
+  font-size: 11px;
+  color: #b3b3b3;
+}
+
+.player-center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 44%;
+  gap: 6px;
+}
+
+.control-buttons {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.control-buttons button {
+  background: none;
+  border: none;
+  color: #b3b3b3;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.control-buttons button:hover {
+  color: #ffffff;
+}
+
+.control-buttons button.green-active {
+  color: #1ed760;
+}
+
+.control-buttons .play-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  color: #000000;
+  justify-content: center;
+}
+
+.play-circle:hover {
+  transform: scale(1.06);
+}
+
+.timeline-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  font-size: 11px;
+  color: #b3b3b3;
+}
+
+.spotify-slider {
+  flex: 1;
+  height: 4px;
+  accent-color: #1ed760;
+  cursor: pointer;
+}
+
+.player-right {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  width: 28%;
+}
+
+.vol-btn {
+  background: none;
+  border: none;
+  color: #b3b3b3;
+  cursor: pointer;
+  display: flex;
+}
+
+.vol-slider {
+  max-width: 100px;
+}
+
+ /* =========================================================
+   RESPONSIVE DESIGN (Tablet & Mobile ke liye)
+   ========================================================= */
+
+/* 1. TABLET SCREEN (1024px se chhoti screen par Right Sidebar hide karein) */
+@media (max-width: 1024px) {
+  .right-sidebar {
+    display: none; /* Tablet par Now Playing panel chhupa dein */
+  }
+}
+
+/* 2. MOBILE SCREEN (768px se chhoti screen par asli Spotify Mobile jaisa look) */
+@media (max-width: 768px) {
+  .spotify-container {
+    padding: 0;
+    gap: 0;
+  }
+
+  /* Left Sidebar ko mobile par hide karein (ya upar tab bar bana dein) */
+  .left-sidebar {
+    display: none;
+  }
+
+  /* Center screen ko poori jagah dein */
+  .center-view {
+    border-radius: 0;
+    padding: 14px;
+    padding-bottom: 110px; /* Neeche ke player ke liye jagah chhodein */
+  }
+
+  /* Top Header aur Search bar ko mobile width ke hisab se set karein */
+  .center-header {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .nav-arrows {
+    display: none; /* Mobile par back/forward arrows ki zaroorat nahi */
+  }
+
+  .search-bar {
+    width: 100%;
+  }
+
+  .section-header h1 {
+    font-size: 22px;
+  }
+
+  /* Quick Play Cards ko 3 column se 2 column mein badlein */
+  .quick-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .quick-card img {
+    width: 48px;
+    height: 48px;
+  }
+
+  .quick-card span {
+    font-size: 12px;
+    padding: 0 8px;
+  }
+
+  /* Tracklist Table se Album aur Duration column hatayein taaki mobile par bheed na ho */
+  .tracks-table th:nth-child(3),
+  .tracks-table td:nth-child(3),
+  .tracks-table th:nth-child(5),
+  .tracks-table td:nth-child(5) {
+    display: none;
+  }
+
+  /* Bottom Music Player ko Mobile Mini-Player banayein */
+  .bottom-player {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: auto;
+    flex-direction: column;
+    padding: 10px 14px;
+    background-color: #181818;
+    border-top: 1px solid #282828;
+    gap: 8px;
+    z-index: 100;
+  }
+
+  /* Mobile par Volume slider chhupayein (phone ke volume buttons kaam karte hain) */
+  .player-right {
+    display: none;
+  }
+
+  .player-left {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .player-left img {
+    width: 42px;
+    height: 42px;
+  }
+
+  .player-center {
+    width: 100%;
+    gap: 4px;
+  }
+
+  .control-buttons {
+    gap: 24px;
+  }
+}
+
