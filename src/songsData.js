@@ -57,4 +57,84 @@ export const songsList = [
     cover: "/images/7.jfif",
     file: "/songs/7.mp3"
   },
+  {
+    id: 8,
+    title: "Fonk",
+    artist: "Anirudh Ravichander, Arijit Singh",
+    album: "Jawan",
+    cover: "/images/8.jfif",
+    file: "/songs/8.mpeg"
+  },
+  {
+    id: 9,
+    title: "Fonk",
+    artist: "Anirudh Ravichander, Arijit Singh",
+    album: "Jawan",
+    cover: "/images/9.jfif",
+    file: "/songs/9.mpeg"
+  },
+  {
+    id: 10,
+    title: "Fonk",
+    artist: "Anirudh Ravichander, Arijit Singh",
+    album: "Jawan",
+    cover: "/images/10.jfif",
+    file: "/songs/10.mpeg"
+  },
+    {
+    id: 11,
+    title: "Fonk",
+    artist: "Anirudh Ravichander, Arijit Singh",
+    album: "Jawan",
+    cover: "/images/11.jfif",
+    file: "/songs/11.mpeg"
+  },
+    {
+    id: 12,
+    title: "Fonk",
+    artist: "Anirudh Ravichander, Arijit Singh",
+    album: "Jawan",
+    cover: "/images/12.jfif",
+    file: "/songs/12.mpeg"
+  },
+    {
+    id: 13,
+    title: "Fonk",
+    artist: "Anirudh Ravichander, Arijit Singh",
+    album: "Jawan",
+    cover: "/images/13.jfif",
+    file: "/songs/13.mpeg"
+  },
+    {
+    id: 14,
+    title: "Fonk",
+    artist: "Anirudh Ravichander, Arijit Singh",
+    album: "Jawan",
+    cover: "/images/14.jfif",
+    file: "/songs/14.mpeg"
+  },
+    {
+    id: 15,
+    title: "Fonk",
+    artist: "Anirudh Ravichander, Arijit Singh",
+    album: "Jawan",
+    cover: "/images/15.jfif",
+    file: "/songs/15.mpeg"
+  },
+    {
+    id: 16,
+    title: "Fonk",
+    artist: "Anirudh Ravichander, Arijit Singh",
+    album: "Jawan",
+    cover: "/images/16.jfif",
+    file: "/songs/16.mpeg"
+  },
+    {
+    id: 17,
+    title: "Fonk",
+    artist: "Anirudh Ravichander, Arijit Singh",
+    album: "Jawan",
+    cover: "/images/17.jfif",
+    file: "/songs/17.mpeg"
+  },
 ];
