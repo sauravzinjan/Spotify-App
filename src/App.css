@@ -635,3 +635,79 @@ body {
   }
 }
 
+/* === NAYA: OFFLINE BUTTON AUR LOADER STYLING === */
+.offline-icon-box {
+  width: 44px;
+  height: 44px;
+  border-radius: 4px;
+  background-color: #163322;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.offline-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 4px;
+  transition: transform 0.2s;
+}
+
+.offline-btn:hover {
+  transform: scale(1.15);
+}
+
+/* Gaana save hote samay ghumne wala animation */
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+.spin-icon {
+  animation: spin 1s linear infinite;
+}
+
+/* Desktop par mobile wala pill button chhupa rahega */
+.mobile-offline-pill {
+  display: none;
+}
+
+/* === MOBILE SCREEN KE LIYE NAYA OFFLINE ADJUSTMENT === */
+@media (max-width: 768px) {
+  .mobile-offline-pill {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background-color: #242424;
+    color: #ffffff;
+    border: 1px solid #333;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+  }
+
+  .mobile-offline-pill.active-pill {
+    background-color: #1ed760;
+    color: #000000;
+    border-color: #1ed760;
+  }
+
+  /* Mobile par Download (4th) aur Like (5th) button dikhte rahein, sirf Online/Offline text (6th) hide ho */
+  .tracks-table th:nth-child(5),
+  .tracks-table td:nth-child(5) {
+    display: table-cell;
+  }
+
+  .tracks-table th:nth-child(6),
+  .tracks-table td:nth-child(6) {
+    display: none;
+  }
+}
+

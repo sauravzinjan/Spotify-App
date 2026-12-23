@@ -7,7 +7,8 @@ export default defineConfig({
     react(),
     VitePWA({
       registerType: 'autoUpdate',
-      includeAssets: ['logo.jfif', 'images/*', 'songs/*'],
+      // Ab gaane aur photos Cloudinary par hain, isliye yahan sirf app ka icon rakha hai
+      includeAssets: ['app-icon.jfif'],
       manifest: {
         name: 'My Spotify',
         short_name: 'My Spotify',
@@ -18,13 +19,13 @@ export default defineConfig({
         start_url: '/',
         icons: [
           {
-            src: '/logo.jfif',
+            src: '/app-icon.jfif',
             sizes: '192x192',
             type: 'image/jpeg',
             purpose: 'any maskable'
           },
           {
-            src: '/logo.jfif',
+            src: '/app-icon.jfif',
             sizes: '512x512',
             type: 'image/jpeg',
             purpose: 'any maskable'
@@ -32,19 +33,18 @@ export default defineConfig({
         ]
       },
       workbox: {
-        // 50 MB tak ki files ko cache karne ki permission
         maximumFileSizeToCacheInBytes: 50 * 1024 * 1024,
-        globPatterns: ['**/*.{js,css,html,ico,png,jpg,jfif,mp3,svg}'],
-        // MP3 audio files ko offline bajane ke liye special rule
+        globPatterns: ['**/*.{js,css,html,ico,png,jpg,jfif,svg}'],
+        // Cloudinary ke gaano aur photos ko offline support dene ka rule
         runtimeCaching: [
           {
-            urlPattern: ({ url }) => url.pathname.endsWith('.mp3'),
+            urlPattern: ({ url }) => url.hostname.includes('cloudinary.com'),
             handler: 'CacheFirst',
             options: {
-              cacheName: 'offline-songs-cache',
+              cacheName: 'cloudinary-media-cache',
               rangeRequests: true,
               expiration: {
-                maxEntries: 50,
+                maxEntries: 100,
                 maxAgeSeconds: 60 * 60 * 24 * 30 // 30 din tak save rahega
               }
             }
@@ -54,5 +54,3 @@ export default defineConfig({
     })
   ]
 });
-
-

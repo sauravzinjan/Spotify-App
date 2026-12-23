@@ -6,241 +6,241 @@ export const songsList = [
     title: "Kesariya",
     artist: "Arijit Singh",
     album: "Brahmastra",
-    cover: "/images/1.jfif", // public/images folder se photo uthayega
-    file: "/songs/1.mp3"     // public/songs folder se MP3 uthayega
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002166/30.jpg", // public/images folder se photo uthayega
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001730/1.mp3"     // public/songs folder se MP3 uthayega
   },
   {
     id: 2,
     title: "Apna Bana Le",
     artist: "Arijit Singh, Sachin-Jigar",
     album: "Bhediya",
-    cover: "/images/2.jfif",
-    file: "/songs/2.mp3"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002164/29.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001748/2.mp3"
   },
   {
     id: 3,
     title: "Doreamon ",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/3.jfif",
-    file: "/songs/3.mp3"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002141/3.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001641/3.mp3"
   },
   {
     id: 4,
     title: "Chaleya",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/4.jfif",
-    file: "/songs/4.mp3"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002163/27.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001728/4.mp3"
   },
   {
     id: 5,
     title: "ishq",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/5.jfif",
-    file: "/songs/5.mp3"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002162/26.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001713/5.mp3"
   },
   {
     id: 6,
     title: "prem ratan dhan payo",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/6.jfif",
-    file: "/songs/6.mp3"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002161/25.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001765/6.mp3"
   },
   {
     id: 7,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/7.jfif",
-    file: "/songs/7.mp3"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002160/24.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001767/7.mp3"
   },
   {
     id: 8,
     title: "Zingaat",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/8.jfif",
-    file: "/songs/8.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002159/23.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001768/8.mp3"
   },
   {
     id: 9,
     title: "Akh_Lad_Jaave",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/9.jfif",
-    file: "/songs/9.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002157/22.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001765/9.mp3"
   },
   {
     id: 10,
     title: "Nashe_Si_Chadh_Gayi",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/10.jfif",
-    file: "/songs/10.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002157/21.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001768/10.mp3"
   },
     {
     id: 11,
     title: "Dilbar",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/11.jfif",
-    file: "/songs/11.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002156/20.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001814/11.mp3"
   },
     {
     id: 12,
     title: "Chikani_Chameli",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/12.jfif",
-    file: "/songs/12.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002156/19.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001828/12.mp3"
   },
     {
     id: 13,
     title: "Ji_Ji_Re_Ji",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/13.jfif",
-    file: "/songs/13.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002155/18.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001820/13.mp3"
   },
     {
     id: 14,
     title: "SHEILA_KI_JAWANI",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/14.jpeg",
-    file: "/songs/14.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002153/17.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001820/14.mp3"
   },
     {
     id: 15,
     title: "Param_Sundari",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/15.jfif",
-    file: "/songs/15.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002153/16.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001799/15.mp3"
   },
     {
     id: 16,
     title: "Bang_Bang",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/16.jfif",
-    file: "/songs/16.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002152/15.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001825/16.mp3"
   },
     {
     id: 17,
     title: "#",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/17.jfif",
-    file: "/songs/17.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002152/14.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001829/17.mp3"
   },
   {
     id: 18,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/18.jfif",
-    file: "/songs/18.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002150/13.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001848/18.mp3"
   },
   {
     id: 19,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/19.jfif",
-    file: "/songs/19.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002148/12.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001848/19.mp3"
   },
   {
     id: 20,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/20.jfif",
-    file: "/songs/20.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002148/11.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001845/20.mp3"
   },
   {
     id: 21,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/21.jfif",
-    file: "/songs/21.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002147/10.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001834/21.mp3"
   },
   {
     id: 22,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/22.jfif",
-    file: "/songs/22.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002145/9.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001864/22.mp3"
   },
   {
     id: 23,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/23.jfif",
-    file: "/songs/23.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002144/8.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001864/23.mp3"
   },
   {
     id: 24,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/24.jfif",
-    file: "/songs/24.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002144/7.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001853/24.mp3"
   },
   {
     id: 25,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/25.jfif",
-    file: "/songs/25.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002143/6.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001879/25.mp3"
   },
   {
     id: 26,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/26.jfif",
-    file: "/songs/26.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002142/5.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001861/26.mp3"
   },
   {
     id: 27,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/27.jfif",
-    file: "/songs/27.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002141/4.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001881/27.mp3"
   },
   {
     id: 28,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/28.jfif",
-    file: "/songs/28.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002164/28.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001879/28.mp3"
   },
   {
     id: 29,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/29.jfif",
-    file: "/songs/29.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002140/2.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001882/29.mp3"
   },
   {
     id: 30,
     title: "Fonk",
     artist: "Anirudh Ravichander, Arijit Singh",
     album: "Jawan",
-    cover: "/images/30.jfif",
-    file: "/songs/30.mpeg"
+    cover: "https://res.cloudinary.com/ezat1dbj/image/upload/v1798002141/1.jpg",
+    file: "https://res.cloudinary.com/ezat1dbj/video/upload/v1798001879/30.mp3"
   },
   
 
-];
+]
