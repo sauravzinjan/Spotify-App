@@ -590,8 +590,8 @@ body {
   /* Tracklist Table se Album aur Duration column hatayein taaki mobile par bheed na ho */
   .tracks-table th:nth-child(3),
   .tracks-table td:nth-child(3),
-  .tracks-table th:nth-child(5),
-  .tracks-table td:nth-child(5) {
+  .tracks-table th:nth-child(6),
+  .tracks-table td:nth-child(6) {
     display: none;
   }
 

@@ -1,5 +1,5 @@
 import React, { useState, useRef, useEffect } from "react";
-// Lucide-react se saare asli Spotify wale icons import kar rahe hain
+// Lucide-react se saare asli Spotify wale icons + Offline Download icons import kar rahe hain
 import {
   Play,
   Pause,
@@ -16,7 +16,9 @@ import {
   ListMusic,
   Clock,
   ChevronLeft,
-  ChevronRight
+  ChevronRight,
+  Download,
+  CheckCircle
 } from "lucide-react";
 import { songsList } from "./songsData";
 import "./App.css";
@@ -33,10 +35,11 @@ export default function App() {
   const [isShuffle, setIsShuffle] = useState(false);   // Random song mode
   const [isRepeat, setIsRepeat] = useState(false);     // Repeat song mode
   const [likedSongs, setLikedSongs] = useState([]);    // Liked gaano ki IDs
+  const [downloadedSongs, setDownloadedSongs] = useState([]); // App ke andar offline save huye gaano ki IDs
   const [activeTab, setActiveTab] = useState("home");  // 'home' ya 'liked' tab
   const [selectedCategory, setSelectedCategory] = useState("all"); // Category filter
 
-  // Upar dikhne wale 7 Category Boxes ki list
+  // Upar dikhne wale 7 Category Boxes ki list (Aapke rakhe huye naamon ke saath)
   const categories = [
     { id: "all", name: "🎵 All Songs", color: "#1ed760" },
     { id: "sad", name: "💔 Lofi Songs", color: "#3b82f6" },
@@ -97,13 +100,28 @@ export default function App() {
     setIsPlaying(true);
   };
 
-  // === 4. LIKE (HEART) BUTTON KA LOGIC ===
+  // === 4. LIKE (HEART) AUR APP-ONLY OFFLINE SAVE LOGIC ===
   const toggleLike = (e, songId) => {
     e.stopPropagation();
     if (likedSongs.includes(songId)) {
       setLikedSongs(likedSongs.filter((id) => id !== songId));
     } else {
       setLikedSongs([...likedSongs, songId]);
+    }
+  };
+
+  // Gaane ko sirf App ke andar Offline Cache mein save karne ka function (Phone storage mein download nahi hoga)
+  const handleDownloadOffline = async (e, song) => {
+    e.stopPropagation();
+    try {
+      const cache = await caches.open("offline-songs-cache");
+      await cache.add(song.file);
+
+      if (!downloadedSongs.includes(song.id)) {
+        setDownloadedSongs([...downloadedSongs, song.id]);
+      }
+    } catch (err) {
+      alert("Offline save karne mein dikkat aayi, internet check karein.");
     }
   };
 
@@ -273,7 +291,7 @@ export default function App() {
             <h1>{activeTab === "liked" ? "Liked Songs" : "Browse Categories"}</h1>
           </div>
 
-          {/* 7 CATEGORY BOXES (All, Sad, Romantic, DJ, Motivation, Marathi, God) */}
+          {/* 7 CATEGORY BOXES */}
           {activeTab === "home" && (
             <div className="category-grid">
               {categories.map((cat) => (
@@ -307,6 +325,7 @@ export default function App() {
                     <th>Title</th>
                     <th>Album</th>
                     <th>Like</th>
+                    <th>Offline</th>
                     <th><Clock size={16} /></th>
                   </tr>
                 </thead>
@@ -315,6 +334,7 @@ export default function App() {
                     const actualIndex = songsList.findIndex((s) => s.id === song.id);
                     const isCurrent = actualIndex === currentIndex;
                     const isLiked = likedSongs.includes(song.id);
+                    const isSavedOffline = downloadedSongs.includes(song.id);
 
                     return (
                       <tr
@@ -343,6 +363,20 @@ export default function App() {
                               fill={isLiked ? "#1ed760" : "none"}
                               color={isLiked ? "#1ed760" : "#b3b3b3"}
                             />
+                          </button>
+                        </td>
+                        {/* App-Only Offline Save Button */}
+                        <td>
+                          <button
+                            className="heart-btn"
+                            onClick={(e) => handleDownloadOffline(e, song)}
+                            title="Save Offline in App"
+                          >
+                            {isSavedOffline ? (
+                              <CheckCircle size={18} color="#1ed760" />
+                            ) : (
+                              <Download size={18} color="#b3b3b3" />
+                            )}
                           </button>
                         </td>
                         <td className="track-duration">MP3</td>
